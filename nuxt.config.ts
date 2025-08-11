@@ -2,5 +2,9 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  pages: true
+  pages: true,
+  css: ['vuetify/styles'],
+  build: {
+    transpile: ['vuetify']
+  }
 })

@@ -1,7 +1,7 @@
 <template>
-  <div>
+  <v-app>
     <NuxtRouteAnnouncer />
     <NuxtPage />
-  </div>
+  </v-app>
   
 </template>

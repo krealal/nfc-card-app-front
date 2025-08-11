@@ -5,6 +5,7 @@ import { useRoute } from 'vue-router'
 const route = useRoute()
 const id = route.params.id as string
 
+
 type ApiResponse = {
   message: {
     userId: string
@@ -33,7 +34,9 @@ const message = computed(() => data.value?.message)
       <div class="meta">
         <span class="meta-item">{{ message.category }}</span>
         <span class="separator">·</span>
-        <span class="meta-item">user: {{ message.userId }}</span>
+        <NuxtLink class="meta-item" :to="`/profile/${message.userId}`">
+          user: {{ message.userId }}
+        </NuxtLink>
         <span class="separator">·</span>
         <span class="meta-item">msg: {{ message.messageId }}</span>
       </div>
@@ -63,7 +66,6 @@ const message = computed(() => data.value?.message)
   font-size: 0.9rem;
   color: #555;
 }
-.meta-item { }
 .separator {
   margin: 0 6px;
   color: #aaa;

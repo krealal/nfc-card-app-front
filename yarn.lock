@@ -6059,6 +6059,7 @@ __metadata:
     nuxt: "npm:^4.0.3"
     vue: "npm:^3.5.18"
     vue-router: "npm:^4.5.1"
+    vuetify: "npm:^3.9.4"
   languageName: unknown
   linkType: soft
 
@@ -8802,6 +8803,25 @@ __metadata:
     typescript:
       optional: true
   checksum: 10c0/d39e8eefd45a80f347e5b9b98056bf56a4dac33b6c21168b295d5882ab981aea1345e3a1e53f31d936496650ee6b01cfc53b067b282663d3157643f239456c3c
+  languageName: node
+  linkType: hard
+
+"vuetify@npm:^3.9.4":
+  version: 3.9.4
+  resolution: "vuetify@npm:3.9.4"
+  peerDependencies:
+    typescript: ">=4.7"
+    vite-plugin-vuetify: ">=2.1.0"
+    vue: ^3.5.0
+    webpack-plugin-vuetify: ">=3.1.0"
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+    vite-plugin-vuetify:
+      optional: true
+    webpack-plugin-vuetify:
+      optional: true
+  checksum: 10c0/9f286c13ecec85683191c6ab48d652ad26ce85c27c100acb69be8dc49eb1b116b3d975a79119d274af51acf9611f7b883a7265b9301fbeb5faa6b65b097e231b
   languageName: node
   linkType: hard
 
